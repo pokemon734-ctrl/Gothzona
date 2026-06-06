@@ -1,0 +1,2 @@
+# Gothzona
+Aplikacja
